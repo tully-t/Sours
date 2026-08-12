@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="192" height="192" viewBox="0 0 192 192"
+     fill="none" version="1.1">
+
+  <defs>
+    <linearGradient id="komikkuRed" x1="22" y1="96" x2="170" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF5555"/>
+      <stop offset="1" stop-color="#FF2A2A"/>
+    </linearGradient>
+    <linearGradient id="komikkuPeach" x1="45" y1="96" x2="147" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE6D5"/>
+      <stop offset="1" stop-color="#F7CFB8"/>
+    </linearGradient>
+    <linearGradient id="komikkuInk" x1="48" y1="96" x2="144" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#031019"/>
+      <stop offset="1" stop-color="#13232D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Komikku's red circular identity, opened slightly at top and bottom in Sours style. -->
+  <path d="M84 23
+           C50 28 26 57 26 96
+           C26 135 50 164 84 169"
+        stroke="url(#komikkuRed)"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M108 169
+           C142 164 166 135 166 96
+           C166 57 142 28 108 23"
+        stroke="url(#komikkuRed)"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <g transform="translate(-2.5 -13.5)">
+  <!-- Top segment of Komikku's distinctive inner mark. -->
+  <path d="M61 76
+           C78 68 101 66 126 70
+           C136 72 142 78 142 88"
+        stroke="url(#komikkuPeach)"
+        stroke-width="18"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  <path d="M61 76
+           C78 68 101 66 126 70
+           C136 72 142 78 142 88"
+        stroke="url(#komikkuInk)"
+        stroke-width="9"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Lower C-like segment, preserving the official logo silhouette without filling it solid. -->
+  <path d="M61 108
+           C55 118 60 134 72 142
+           C86 152 109 153 137 149
+           L137 134
+           C113 138 93 138 80 133
+           C70 129 65 121 67 114"
+        stroke="url(#komikkuPeach)"
+        stroke-width="18"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  <path d="M61 108
+           C55 118 60 134 72 142
+           C86 152 109 153 137 149
+           L137 134
+           C113 138 93 138 80 133
+           C70 129 65 121 67 114"
+        stroke="url(#komikkuInk)"
+        stroke-width="9"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Small red accent reproduces the app's original red-on-dark inner detailing. -->
+  <path d="M86 89
+           C101 86 116 87 130 90"
+        stroke="url(#komikkuRed)"
+        stroke-width="4.5"
+        stroke-linecap="round"/>
+
+  <path d="M84 124
+           C97 128 113 128 128 126"
+        stroke="url(#komikkuRed)"
+        stroke-width="4.5"
+        stroke-linecap="round"/>
+  </g>
+</svg>
