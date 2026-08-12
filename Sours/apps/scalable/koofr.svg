@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="192" height="192" viewBox="0 0 192 192"
+     fill="none" version="1.1">
+  <defs>
+    <!-- Koofr's current bright green brand identity. -->
+    <linearGradient id="koofrGreen" x1="24" y1="96" x2="168" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#68C900"/>
+      <stop offset="0.55" stop-color="#79D000"/>
+      <stop offset="1" stop-color="#8AD600"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Suitcase handle. -->
+  <path d="M70 42
+           V31
+           C70 24 75 20 82 20
+           H110
+           C117 20 122 24 122 31
+           V42"
+        stroke="url(#koofrGreen)"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Main suitcase outline, split into two sections for a restrained Sours-style break. -->
+  <path d="M84 42
+           H48
+           C34 42 25 51 25 65
+           V139
+           C25 153 34 162 48 162
+           H84"
+        stroke="url(#koofrGreen)"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M108 162
+           H144
+           C158 162 167 153 167 139
+           V65
+           C167 51 158 42 144 42
+           H108"
+        stroke="url(#koofrGreen)"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Four internal compartments curve toward the central four-point star.
+       The star itself remains transparent, matching the negative-space brand mark. -->
+  <path d="M46 68
+           H78
+           C86 68 90 72 90 80
+           V88"
+        stroke="url(#koofrGreen)"
+        stroke-width="12"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M102 88
+           V80
+           C102 72 106 68 114 68
+           H146"
+        stroke="url(#koofrGreen)"
+        stroke-width="12"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M46 136
+           H78
+           C86 136 90 132 90 124
+           V104"
+        stroke="url(#koofrGreen)"
+        stroke-width="12"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M102 104
+           V124
+           C102 132 106 136 114 136
+           H146"
+        stroke="url(#koofrGreen)"
+        stroke-width="12"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Small tips define the four-point star more clearly without filling it. -->
+  <path d="M96 83 V91"
+        stroke="url(#koofrGreen)"
+        stroke-width="5"
+        stroke-linecap="round"/>
+  <path d="M96 101 V109"
+        stroke="url(#koofrGreen)"
+        stroke-width="5"
+        stroke-linecap="round"/>
+  <path d="M83 96 H91"
+        stroke="url(#koofrGreen)"
+        stroke-width="5"
+        stroke-linecap="round"/>
+  <path d="M101 96 H109"
+        stroke="url(#koofrGreen)"
+        stroke-width="5"
+        stroke-linecap="round"/>
+</svg>
