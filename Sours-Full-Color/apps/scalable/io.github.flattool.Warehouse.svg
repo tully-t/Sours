@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="192" height="192" viewBox="0 0 192 192"
+     fill="none" version="1.1">
+  <defs>
+    <!-- Matches Warehouse's existing blue identity. -->
+    <linearGradient id="warehouseBlue" x1="18" y1="96" x2="174" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#62A0EA"/>
+      <stop offset="0.52" stop-color="#3574BF"/>
+      <stop offset="1" stop-color="#1A5FB4"/>
+    </linearGradient>
+
+    <!-- Cardboard-package colors from the upstream icon. -->
+    <linearGradient id="warehouseBox" x1="45" y1="96" x2="147" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D4A782"/>
+      <stop offset="1" stop-color="#B5835A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Storage cabinet / warehouse rack. -->
+  <path d="M54 20
+           H138
+           C151 20 160 29 160 42
+           V150
+           C160 163 151 172 138 172
+           H106"
+        stroke="url(#warehouseBlue)" stroke-width="11"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M86 172
+           H54
+           C41 172 32 163 32 150
+           V42
+           C32 29 41 20 54 20"
+        stroke="url(#warehouseBlue)" stroke-width="11"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Two shelves. -->
+  <path d="M33 78 H159"
+        stroke="url(#warehouseBlue)" stroke-width="9"
+        stroke-linecap="round"/>
+  <path d="M33 126 H159"
+        stroke="url(#warehouseBlue)" stroke-width="9"
+        stroke-linecap="round"/>
+
+  <!-- Upper-left package. -->
+  <path d="M47 42
+           H90
+           V70
+           H47
+           Z"
+        stroke="url(#warehouseBox)" stroke-width="8"
+        stroke-linejoin="round"/>
+  <!-- Upper-left tape + label. -->
+  <path d="M68.5 42 V70"
+        stroke="url(#warehouseBox)" stroke-width="4"
+        stroke-linecap="round"/>
+  <path d="M53 50 H64"
+        stroke="url(#warehouseBox)" stroke-width="3.5"
+        stroke-linecap="round"/>
+
+  <!-- Upper-right smaller package. -->
+  <path d="M108 48
+           H146
+           V70
+           H108
+           Z"
+        stroke="url(#warehouseBox)" stroke-width="8"
+        stroke-linejoin="round"/>
+  <path d="M127 48 V70"
+        stroke="url(#warehouseBox)" stroke-width="4"
+        stroke-linecap="round"/>
+  <path d="M114 55 H123"
+        stroke="url(#warehouseBox)" stroke-width="3.5"
+        stroke-linecap="round"/>
+
+  <!-- Lower-left smaller package. -->
+  <path d="M47 96
+           H85
+           V118
+           H47
+           Z"
+        stroke="url(#warehouseBox)" stroke-width="8"
+        stroke-linejoin="round"/>
+  <path d="M66 96 V118"
+        stroke="url(#warehouseBox)" stroke-width="4"
+        stroke-linecap="round"/>
+  <path d="M53 103 H62"
+        stroke="url(#warehouseBox)" stroke-width="3.5"
+        stroke-linecap="round"/>
+
+  <!-- Lower-right larger package. -->
+  <path d="M102 90
+           H146
+           V118
+           H102
+           Z"
+        stroke="url(#warehouseBox)" stroke-width="8"
+        stroke-linejoin="round"/>
+  <path d="M124 90 V118"
+        stroke="url(#warehouseBox)" stroke-width="4"
+        stroke-linecap="round"/>
+  <path d="M108 98 H120"
+        stroke="url(#warehouseBox)" stroke-width="3.5"
+        stroke-linecap="round"/>
+
+  <!-- Minimal base line detail, with the same center gap as the outer frame. -->
+  <path d="M50 150 H86"
+        stroke="url(#warehouseBlue)" stroke-width="7"
+        stroke-linecap="round"/>
+  <path d="M106 150 H142"
+        stroke="url(#warehouseBlue)" stroke-width="7"
+        stroke-linecap="round"/>
+</svg>
