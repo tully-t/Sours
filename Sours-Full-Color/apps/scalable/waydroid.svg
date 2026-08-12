@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="192" height="192" viewBox="0 0 192 192"
+     fill="none" version="1.1">
+
+  <defs>
+    <linearGradient id="waydroidGreen" x1="30" y1="70" x2="162" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#35D07F"/>
+      <stop offset="1" stop-color="#42D98C"/>
+    </linearGradient>
+
+    <linearGradient id="waydroidOrange" x1="30" y1="128" x2="162" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFBF20"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Android-style top half of the Waydroid mark. -->
+  <path d="M31 93
+           C34 57 61 34 96 34
+           C131 34 158 57 161 93"
+        stroke="url(#waydroidGreen)"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Antennae. -->
+  <path d="M58 43 L45 24"
+        stroke="url(#waydroidGreen)"
+        stroke-width="11"
+        stroke-linecap="round"/>
+  <path d="M134 43 L147 24"
+        stroke="url(#waydroidGreen)"
+        stroke-width="11"
+        stroke-linecap="round"/>
+
+  <!-- Orange lower circle, with tiny side gaps from the green head. -->
+  <path d="M163 104
+           C159 140 132 164 96 164
+           C60 164 33 140 29 104"
+        stroke="url(#waydroidOrange)"
+        stroke-width="11"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Warm outline beneath the W keeps the original white W legible on light or dark backgrounds. -->
+  <path d="M48 100
+           L71 138
+           L96 110
+           L121 138
+           L144 100"
+        stroke="url(#waydroidOrange)"
+        stroke-width="15"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Waydroid W. -->
+  <path d="M48 100
+           L71 138
+           L96 110
+           L121 138
+           L144 100"
+        stroke="#F5F3EC"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Small deliberate lower-center break/detail in the Sours language. -->
+  <path d="M82 163 H88"
+        stroke="url(#waydroidOrange)"
+        stroke-width="6"
+        stroke-linecap="round"/>
+  <path d="M104 163 H110"
+        stroke="url(#waydroidOrange)"
+        stroke-width="6"
+        stroke-linecap="round"/>
+</svg>
