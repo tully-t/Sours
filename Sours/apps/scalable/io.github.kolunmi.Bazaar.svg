@@ -1,85 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
-  xmlns="http://www.w3.org/2000/svg"
-  width="192"
-  height="192"
-  viewBox="0 0 192 192"
-  fill="none"
-  version="1.1">
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" fill="none" version="1.1">
   <defs>
-    <linearGradient id="bazaarGradient" x1="20" y1="96" x2="172" y2="96" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffde00"/>
-      <stop offset="0.18" stop-color="#ff7a00"/>
-      <stop offset="0.42" stop-color="#ff3f7f"/>
-      <stop offset="0.66" stop-color="#f000ff"/>
-      <stop offset="0.84" stop-color="#a900ff"/>
-      <stop offset="1" stop-color="#5b33ff"/>
+    <linearGradient id="soursBazaar" x1="6" y1="96" x2="186" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e5f230"/>
+      <stop offset="0.18" stop-color="#24d864"/>
+      <stop offset="0.40" stop-color="#00f1fa"/>
+      <stop offset="0.62" stop-color="#006cff"/>
+      <stop offset="0.82" stop-color="#6033ff"/>
+      <stop offset="1" stop-color="#c900ff"/>
     </linearGradient>
   </defs>
 
-  <!-- Bazaar awning: four simple open storefront panels with a small top-center sci-fi gap -->
-  <path
-    d="M33 29
-       H74
-       L68.5 55
-       C66.5 65 58.7 71 49.5 71
-       C40.2 71 33 65.9 29.7 59
-       C27.7 54.8 28.5 50.1 30.2 45.5
-       L36.5 29"
-    stroke="url(#bazaarGradient)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Simplified rounded marquee with a deliberate lower-right gap. -->
+  <path d="M126 67 H27 C17 67 10 60 10 50 V34 C10 24 17 17 27 17 H165 C175 17 182 24 182 34 V50 C182 60 175 67 165 67 H138"
+        stroke="url(#soursBazaar)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <path
-    d="M74 29
-       H94
-       V55.5
-       C94 65.2 86.9 71 78 71
-       C69 71 63 65.1 64.8 56
-       L70.3 29"
-    stroke="url(#bazaarGradient)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Store supports; the right support has the approved cut. -->
+  <path d="M31 68 V111"
+        stroke="url(#soursBazaar)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M161 68 V88"
+        stroke="url(#soursBazaar)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M161 99 V111"
+        stroke="url(#soursBazaar)" stroke-width="11" stroke-linecap="round"/>
 
-  <path
-    d="M100 29
-       H122
-       L127.2 56
-       C129 65 123 71 114 71
-       C105.1 71 98 65.2 98 55.5
-       V29"
-    stroke="url(#bazaarGradient)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Single rounded counter outline with the approved bottom-center cut. -->
+  <path d="M86 175 H28 C17 175 10 168 10 157 V129 C10 118 17 111 28 111 H164 C175 111 182 118 182 129 V157 C182 168 175 175 164 175 H106"
+        stroke="url(#soursBazaar)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <path
-    d="M122 29
-       H158
-       C161.7 29 164.6 31.7 165.8 35.1
-       L172.3 50.8
-       C175.9 59.5 171.5 67.5 163.8 70
-       C154 73.3 144 68 141.6 57.1
-       L135.8 29"
-    stroke="url(#bazaarGradient)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <!-- Stall supports -->
-  <path d="M40 72 V128" stroke="url(#bazaarGradient)" stroke-width="8" stroke-linecap="round"/>
-  <path d="M153 72 V128" stroke="url(#bazaarGradient)" stroke-width="8" stroke-linecap="round"/>
-
-  <!-- Minimal parcel -->
-  <path
-    d="M76 127
-       V106
-       L83 97
-       H109
-       L116 106
-       V127"
-    stroke="url(#bazaarGradient)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M83 97 L88 105 H104 L109 97" stroke="url(#bazaarGradient)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M96 98 V112" stroke="url(#bazaarGradient)" stroke-width="7" stroke-linecap="round"/>
-
-  <!-- Counter -->
-  <rect x="24" y="126" width="144" height="17" rx="8.5"
-        stroke="url(#bazaarGradient)" stroke-width="8"/>
-  <path d="M34 134.5 H158" stroke="url(#bazaarGradient)" stroke-width="4.5" stroke-linecap="round"/>
-
-  <!-- Lower stall frame with deliberate center gap -->
-  <path d="M31 143 V163 C31 168.5 35.5 173 41 173 H91"
-        stroke="url(#bazaarGradient)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M101 173 H151 C156.5 173 161 168.5 161 163 V143"
-        stroke="url(#bazaarGradient)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Minimal counter handle/detail. -->
+  <path d="M82 143 H110"
+        stroke="url(#soursBazaar)" stroke-width="8" stroke-linecap="round"/>
 </svg>
