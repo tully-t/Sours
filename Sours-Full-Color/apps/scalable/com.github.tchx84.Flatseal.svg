@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="192" height="192" viewBox="0 0 128 128"
+     fill="none" version="1.1">
+
+  <defs>
+    <linearGradient id="silver" x1="10" y1="22" x2="118" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DEDDDA"/>
+      <stop offset="0.5" stop-color="#F6F5F4"/>
+      <stop offset="1" stop-color="#C0BFBC"/>
+    </linearGradient>
+    <linearGradient id="silverDark" x1="24" y1="84" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C0BFBC"/>
+      <stop offset="1" stop-color="#8B8A88"/>
+    </linearGradient>
+    <linearGradient id="cardboard" x1="42" y1="36" x2="86" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#CDAA8F"/>
+      <stop offset="0.5" stop-color="#B58360"/>
+      <stop offset="1" stop-color="#8C6245"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main roll -->
+  <path d="M64 4
+           C34.18 4 10 28.18 10 58
+           C10 87.82 34.18 112 64 112
+           C93.82 112 118 87.82 118 58
+           C118 28.18 93.82 4 64 4"
+        stroke="url(#silver)"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Cardboard core -->
+  <ellipse cx="64" cy="58" rx="22" ry="22"
+           stroke="url(#cardboard)"
+           stroke-width="8"/>
+
+  <!-- New inner contour line: directly inside the outer circle and touching it on the left -->
+  <path d="M10 58
+           C10 79 26 96 47 100
+           C67 104 86 98 98 87"
+        stroke="url(#silverDark)"
+        stroke-width="9"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+</svg>
