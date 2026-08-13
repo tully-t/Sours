@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="192" height="192" viewBox="0 0 192 192"
+     fill="none" version="1.1">
+
+  <defs>
+    <linearGradient id="mailPurple" x1="34" y1="42" x2="158" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A98BFF"/>
+      <stop offset="0.52" stop-color="#6D4AFF"/>
+      <stop offset="1" stop-color="#B9A7FF"/>
+    </linearGradient>
+
+    <linearGradient id="flapPurple" x1="39" y1="48" x2="151" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BDA7FF"/>
+      <stop offset="0.55" stop-color="#7A5AF8"/>
+      <stop offset="1" stop-color="#6847F5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Proton Mail envelope body: transparent interior, rounded lower corners. -->
+  <path d="M38 50
+           V134
+           C38 146 46 154 58 154
+           H134
+           C146 154 154 146 154 134
+           V50"
+        stroke="url(#mailPurple)"
+        stroke-width="13"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Characteristic Proton Mail folded M / envelope flap. -->
+  <path d="M39 50
+           L82 87
+           C91 95 101 95 110 87
+           L153 50"
+        stroke="url(#flapPurple)"
+        stroke-width="13"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+</svg>
