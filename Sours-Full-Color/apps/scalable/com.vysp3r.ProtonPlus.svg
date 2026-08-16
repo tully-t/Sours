@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="192" height="192" viewBox="0 0 192 192"
+     fill="none" version="1.1">
+
+  <defs>
+    <linearGradient id="protonPlusGradient"
+                    x1="56" y1="28"
+                    x2="145" y2="158"
+                    gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#35136F"/>
+      <stop offset="0.42" stop-color="#672081"/>
+      <stop offset="0.72" stop-color="#A71A9B"/>
+      <stop offset="1" stop-color="#D51BAE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Stylized ProtonPlus P silhouette, adapted to transparent Sours outlines. -->
+  <path d="M48 157
+           H71
+           L83 101
+           H101
+           C123 101 137 88 141 67
+           C146 43 133 29 111 29
+           H69
+           L66 43
+           H76
+           L72 64
+           H59
+           L56 78
+           H69
+           L54 145
+           H44
+           Z"
+        stroke="url(#protonPlusGradient)"
+        stroke-width="9"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Bowl opening of the original P mark. -->
+  <path d="M91 50
+           H104
+           C115 50 120 56 118 66
+           C116 77 109 82 97 82
+           H84
+           Z"
+        stroke="url(#protonPlusGradient)"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- ProtonPlus + mark. -->
+  <path d="M111 120
+           H126
+           L130 103
+           H145
+           L141 120
+           H158
+           L155 135
+           H138
+           L134 153
+           H119
+           L123 135
+           H108
+           Z"
+        stroke="url(#protonPlusGradient)"
+        stroke-width="9"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+</svg>
