@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="192" height="192" viewBox="0 0 192 192"
+     fill="none" version="1.1">
+  <defs>
+    <linearGradient id="paneBlue" x1="22" y1="34" x2="170" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#245BFF"/>
+      <stop offset="0.55" stop-color="#1599F4"/>
+      <stop offset="1" stop-color="#18D8EA"/>
+    </linearGradient>
+    <linearGradient id="glassWhite" x1="67" y1="47" x2="124" y2="161" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4E6F5"/>
+    </linearGradient>
+    <linearGradient id="wineRed" x1="68" y1="80" x2="123" y2="107" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF4149"/>
+      <stop offset="0.55" stop-color="#F01948"/>
+      <stop offset="1" stop-color="#BE0735"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Four-pane Windows-like shape from the Protontricks identity.
+       Each pane is a separate transparent outline. -->
+  <path d="M24 55
+           Q24 44 36 41
+           L76 33
+           Q88 31 88 43
+           V87
+           H37
+           Q24 87 24 74
+           Z"
+        stroke="url(#paneBlue)" stroke-width="10"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M104 42
+           Q104 31 116 29
+           L156 23
+           Q168 21 168 34
+           V76
+           Q168 88 156 88
+           H104
+           Z"
+        stroke="url(#paneBlue)" stroke-width="10"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M24 108
+           Q24 96 36 96
+           H88
+           V149
+           Q88 161 76 159
+           L36 153
+           Q24 151 24 139
+           Z"
+        stroke="url(#paneBlue)" stroke-width="10"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M104 96
+           H156
+           Q168 96 168 108
+           V150
+           Q168 162 156 160
+           L116 154
+           Q104 152 104 140
+           Z"
+        stroke="url(#paneBlue)" stroke-width="10"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Centered wine glass, intentionally layered over the four panes. -->
+  <path d="M66 51
+           H126
+           L131 78
+           C134 96 125 113 110 120
+           C104 123 101 128 101 135
+           V154"
+        stroke="url(#glassWhite)" stroke-width="10"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M66 51
+           L61 78
+           C58 96 67 113 82 120
+           C88 123 91 128 91 135
+           V154"
+        stroke="url(#glassWhite)" stroke-width="10"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Red wine contour follows the accepted simple curved bowl. -->
+  <path d="M66 83
+           C75 86 82 91 91 94
+           C102 98 114 98 126 91
+           C124 106 113 115 96 115
+           C79 115 68 105 66 83Z"
+        stroke="url(#wineRed)" stroke-width="8"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stem and short flat foot. -->
+  <path d="M96 124 V154"
+        stroke="url(#glassWhite)" stroke-width="10"
+        stroke-linecap="round"/>
+  <path d="M74 162 H118"
+        stroke="url(#glassWhite)" stroke-width="10"
+        stroke-linecap="round"/>
+</svg>
